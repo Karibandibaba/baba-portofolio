@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of Karibandi Baba — IT graduate focused on Python, AI, machine learning and API integration.">
+    <meta name="theme-color" content="#090a12">
+    <title>Karibandi Baba | Python & AI Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+
+    <header class="site-header">
+        <nav class="navbar container" aria-label="Main navigation">
+            <a class="brand" href="#home" aria-label="Karibandi Baba home">KB<span>.</span></a>
+            <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+            <div class="nav-links">
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#experience">Experience</a>
+                <a href="#projects">Projects</a>
+                <a href="#education">Education</a>
+                <a class="nav-contact" href="#contact">Let's talk <span>↗</span></a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero container" id="home">
+            <div class="hero-copy reveal">
+                <div class="availability"><span class="status-dot"></span> OPEN TO ENTRY-LEVEL OPPORTUNITIES</div>
+                <p class="hero-kicker">HELLO, I'M</p>
+                <h1>Karibandi<br><span>Baba.</span></h1>
+                <h2>IT Graduate <i>·</i> Python <i>·</i> AI & Software Development</h2>
+                <p class="hero-description">
+                    I build practical applications by combining Python, machine learning,
+                    computer vision and API integration. I enjoy turning ideas into
+                    useful, working software.
+                </p>
+                <div class="hero-actions">
+                    <a class="button button-primary" href="#projects">Explore my work <span>↘</span></a>
+                    <a class="button button-ghost" href="#contact">Get in touch</a>
+                </div>
+                <div class="hero-socials">
+                    <a href="https://www.linkedin.com/in/baba-karibandi/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+                    <a href="mailto:babakaribandi@gmail.com">Email ↗</a>
+                    <span>Based in India</span>
+                </div>
+            </div>
+
+            <div class="hero-visual reveal">
+                <div class="orbit orbit-a"></div>
+                <div class="orbit orbit-b"></div>
+                <div class="profile-card">
+                    <div class="profile-card-top"><span>PROFILE_OVERVIEW</span><span class="live-mark">● AVAILABLE</span></div>
+                    <div class="monogram">KB<span>.</span></div>
+                    <div class="profile-card-name">Karibandi Baba</div>
+                    <div class="profile-card-role">Computer Science & Engineering · AI</div>
+                    <div class="profile-divider"></div>
+                    <div class="profile-stat-row">
+                        <div><strong>2025</strong><small>GRADUATE</small></div>
+                        <div><strong>Python</strong><small>CORE LANGUAGE</small></div>
+                        <div><strong>AI</strong><small>FOCUS AREA</small></div>
+                    </div>
+                    <div class="code-snippet">
+                        <span class="code-muted"># My approach</span><br>
+                        <b>learn</b>() <span>→</span> <b>build</b>() <span>→</span> <b>improve</b>()
+                    </div>
+                </div>
+                <div class="floating-chip chip-python">Python</div>
+                <div class="floating-chip chip-ai">AI / ML</div>
+                <div class="floating-chip chip-api">API Integration</div>
+            </div>
+            <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
+        </section>
+
+        <section class="section container" id="about">
+            <div class="section-heading reveal">
+                <p class="section-index">01 / ABOUT</p>
+                <h2>A little about <span>me.</span></h2>
+            </div>
+            <div class="about-layout">
+                <p class="about-lead reveal">
+                    A curious developer with a foundation in <span>AI, software development
+                    and integration technologies.</span>
+                </p>
+                <div class="about-detail reveal">
+                    <p>
+                        I am a Computer Science and Engineering graduate specializing in
+                        Artificial Intelligence from Kakinada Institute of Engineering and
+                        Technology. My hands-on learning spans machine learning, computer
+                        vision, Python application development and enterprise API integration.
+                    </p>
+                    <p>
+                        Through internships and projects, I have worked with data preparation,
+                        K-Means clustering, YOLOv8 object detection, BLIP image captioning,
+                        Salesforce CRM concepts and MuleSoft API-led connectivity. I am
+                        interested in entry-level opportunities where I can keep learning
+                        and contribute to real software solutions.
+                    </p>
+                    <a class="text-link" href="#experience">View my experience <span>↗</span></a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-soft" id="skills">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <p class="section-index">02 / TOOLKIT</p>
+                    <h2>Skills I work <span>with.</span></h2>
+                    <p class="section-subtitle">Technologies and concepts from my academic, internship and project experience.</p>
+                </div>
+                <div class="skills-grid">
+                    <article class="skill-card reveal">
+                        <div class="skill-icon">⌘</div><h3>Programming & Web</h3>
+                        <p>Python, SQL, HTML, CSS, Flask, Streamlit, Bootstrap</p>
+                    </article>
+                    <article class="skill-card reveal">
+                        <div class="skill-icon">✳</div><h3>AI & Machine Learning</h3>
+                        <p>Scikit-learn, K-Means, YOLOv8, BLIP, OpenCV, NumPy, Pandas, Hugging Face Transformers</p>
+                    </article>
+                    <article class="skill-card reveal">
+                        <div class="skill-icon">⌁</div><h3>API & Integration</h3>
+                        <p>MuleSoft, Anypoint Studio, RAML, DataWeave, API-led Connectivity, REST APIs, Postman</p>
+                    </article>
+                    <article class="skill-card reveal">
+                        <div class="skill-icon">▦</div><h3>CRM & Developer Tools</h3>
+                        <p>Salesforce CRM, Apex, SOQL, Lightning Components, Git, GitHub, VS Code, Google Colab</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section container" id="experience">
+            <div class="section-heading reveal">
+                <p class="section-index">03 / EXPERIENCE</p>
+                <h2>Learning by <span>doing.</span></h2>
+            </div>
+            <div class="timeline">
+                <article class="timeline-item reveal">
+                    <div class="timeline-date">MAY 2023 — JUL 2023</div>
+                    <div class="timeline-content">
+                        <p class="timeline-type">RESEARCH INTERNSHIP · HYDERABAD, INDIA</p>
+                        <h3>Machine Learning Research Intern</h3>
+                        <h4>IIIT Hyderabad</h4>
+                        <p>Worked on customer segmentation using Python, Pandas, NumPy and Scikit-learn. Explored K-Means clustering, data preprocessing and feature scaling to analyse customer behaviour and identify meaningful groups.</p>
+                    </div>
+                </article>
+                <article class="timeline-item reveal">
+                    <div class="timeline-date">OCT 2023 — NOV 2023</div>
+                    <div class="timeline-content">
+                        <p class="timeline-type">DEVELOPER VIRTUAL INTERNSHIP · REMOTE</p>
+                        <h3>Developer Virtual Intern</h3>
+                        <h4>Salesforce</h4>
+                        <p>Explored Salesforce CRM development with Apex, SOQL and Lightning Components. Worked with custom objects, validation rules, reports and dashboards to understand CRM customization and business process automation.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="section section-soft" id="projects">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <p class="section-index">04 / SELECTED WORK</p>
+                    <h2>Projects built with <span>purpose.</span></h2>
+                    <p class="section-subtitle">A selection of academic and technical projects described in my resume.</p>
+                </div>
+                <div class="projects-grid">
+                    <article class="project-card project-featured reveal">
+                        <div class="project-top"><span class="project-number">01</span><span class="project-category">COMPUTER VISION</span></div>
+                        <div class="project-art art-vision"><div class="vision-frame"><span></span><i></i><b></b></div><div class="art-caption">OBJECT DETECTION / IMAGE CAPTIONING</div></div>
+                        <h3>Scene Understanding Using Computer Vision</h3>
+                        <p>Built an AI-powered application combining YOLOv8 object detection and BLIP image captioning to analyse uploaded images and generate contextual descriptions. Created an interactive Streamlit interface for image uploads and visual results.</p>
+                        <div class="project-tags"><span>Python</span><span>OpenCV</span><span>YOLOv8</span><span>BLIP</span><span>Streamlit</span></div>
+                    </article>
+                    <article class="project-card reveal">
+                        <div class="project-top"><span class="project-number">02</span><span class="project-category">MACHINE LEARNING</span></div>
+                        <div class="project-art art-cluster"><div class="cluster-dots"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><span>K-MEANS / CUSTOMER GROUPS</span></div>
+                        <h3>Customer Segmentation</h3>
+                        <p>Developed a K-Means clustering workflow to group customers based on dataset characteristics. Used Pandas and NumPy for data handling, preprocessing and feature scaling, then analysed the resulting groups.</p>
+                        <div class="project-tags"><span>Python</span><span>Pandas</span><span>NumPy</span><span>Scikit-learn</span></div>
+                    </article>
+                    <article class="project-card reveal">
+                        <div class="project-top"><span class="project-number">03</span><span class="project-category">API INTEGRATION</span></div>
+                        <div class="project-art art-api"><div class="api-node">ORDER</div><div class="api-line">↔</div><div class="api-node">PAYMENT</div><div class="api-line">↔</div><div class="api-node">PRODUCT</div><span>API-LED WORKFLOW</span></div>
+                        <h3>E-Commerce Order Processing</h3>
+                        <p>Designed an API-led integration solution for order, payment and product workflows. Created REST API specifications with RAML and used DataWeave transformations, routing and exception-handling concepts.</p>
+                        <div class="project-tags"><span>MuleSoft</span><span>RAML</span><span>DataWeave</span><span>REST APIs</span></div>
+                    </article>
+                    <article class="project-card reveal">
+                        <div class="project-top"><span class="project-number">04</span><span class="project-category">FULL-STACK DEVELOPMENT</span></div>
+                        <div class="project-art art-fullstack"><div class="browser-bar"><i></i><i></i><i></i></div><div class="browser-content"><span></span><span></span><span></span><b>CONNECT / CREATE / MANAGE</b></div></div>
+                        <h3>ConnectSphere – Full Stack Web Application</h3>
+                        <p>Developed a web application with user authentication concepts, CRUD operations and SQL database connectivity. Connected frontend components with Python backend functionality and REST APIs.</p>
+                        <div class="project-tags"><span>Python</span><span>HTML</span><span>CSS</span><span>SQL</span><span>REST APIs</span></div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section container" id="education">
+            <div class="section-heading reveal">
+                <p class="section-index">05 / EDUCATION</p>
+                <h2>My learning <span>journey.</span></h2>
+            </div>
+            <div class="education-list">
+                <article class="education-item reveal">
+                    <div class="education-year">2021 — 2025</div>
+                    <div><h3>B.Tech — Computer Science and Engineering (AI)</h3><p>Kakinada Institute of Engineering and Technology</p></div>
+                    <span class="education-level">BACHELOR'S</span>
+                </article>
+                <article class="education-item reveal">
+                    <div class="education-year">2019 — 2021</div>
+                    <div><h3>Intermediate — MPC</h3><p>Sri Chaitanya Junior College, Kovvur</p></div>
+                    <span class="education-level">INTERMEDIATE</span>
+                </article>
+                <article class="education-item reveal">
+                    <div class="education-year">2018 — 2019</div>
+                    <div><h3>Secondary School Certificate</h3><p>Radiant High School, Tallapudi</p></div>
+                    <span class="education-level">SSC</span>
+                </article>
+            </div>
+        </section>
+
+        <section class="section section-soft" id="certifications">
+            <div class="container certification-layout">
+                <div class="section-heading reveal">
+                    <p class="section-index">06 / CERTIFICATIONS</p>
+                    <h2>Always <span>learning.</span></h2>
+                </div>
+                <div class="certification-list reveal">
+                    <div><span class="cert-mark">✦</span><p><strong>MuleSoft Certified Developer – Level 1</strong><small>MuleSoft</small></p></div>
+                    <div><span class="cert-mark">✦</span><p><strong>Foundation of Modern Machine Learning</strong><small>IIIT Hyderabad</small></p></div>
+                    <div><span class="cert-mark">✦</span><p><strong>Salesforce Developer Virtual Internship</strong><small>Salesforce</small></p></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section container contact-section" id="contact">
+            <div class="contact-panel reveal">
+                <p class="section-index">07 / CONTACT</p>
+                <h2>Let's build something<br><span>meaningful.</span></h2>
+                <p class="contact-intro">Have an opportunity, collaboration or a project idea? I'd be happy to connect.</p>
+                <div class="contact-details">
+                    <a href="mailto:babakaribandi@gmail.com">babakaribandi@gmail.com</a>
+                    <a href="tel:+919963125912">+91 99631 25912</a>
+                    <a href="https://www.linkedin.com/in/baba-karibandi/" target="_blank" rel="noopener noreferrer">LinkedIn profile ↗</a>
+                </div>
+
+                {% with messages = get_flashed_messages(with_categories=true) %}
+                    {% if messages %}
+                        {% for category, message in messages %}
+                            <div class="flash {{ category }}" role="status">{{ message }}</div>
+                        {% endfor %}
+                    {% endif %}
+                {% endwith %}
+
+                <form class="contact-form" action="{{ url_for('contact') }}" method="POST">
+                    <div class="honeypot" aria-hidden="true">
+                        <label>Leave this field empty<input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+                    </div>
+                    <div class="form-row">
+                        <label>Your name<input type="text" name="name" maxlength="80" placeholder="Enter your name" required></label>
+                        <label>Your email<input type="email" name="email" maxlength="120" placeholder="you@example.com" required></label>
+                    </div>
+                    <label>Subject<input type="text" name="subject" maxlength="120" placeholder="What would you like to discuss?" required></label>
+                    <label>Message<textarea name="message" rows="5" maxlength="3000" placeholder="Write your message..." required></textarea></label>
+                    <button class="button button-primary submit-button" type="submit">Send message <span>↗</span></button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner"><a class="brand" href="#home">KB<span>.</span></a><p>Designed & built with Python Flask.</p><a href="#home">Back to top ↑</a></div>
+        <p class="copyright">© 2026 Karibandi Baba. All rights reserved.</p>
+    </footer>
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
